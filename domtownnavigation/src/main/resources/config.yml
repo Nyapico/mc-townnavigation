@@ -1,0 +1,8 @@
+# Mainでのみ配置。本人のTowny処理を利用し、追加手数料は常に0。
+travel-enabled: true
+territory-enabled: true
+townygui-integration: true
+# TownyGUI 0.1.1 の公開Holder/画面/空き枠を照合後だけ注入。
+main-travel-slot: 33
+town-territory-slot: 30
+confirmation-seconds: 60

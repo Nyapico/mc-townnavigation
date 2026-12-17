@@ -1,0 +1,16 @@
+name: DomTownNavigation
+version: '1.0.0'
+main: net.domcraft.townnavigation.DomTownNavigationPlugin
+api-version: '1.21'
+depend: [Towny]
+softdepend: [TownyGUI, TownActivityBonus]
+commands:
+  domtownnav:
+    description: 同国の町一覧・領土内訳
+    usage: /domtownnav [travel|territory|clear|adminclear <player|UUID>]
+    permission: domtownnavigation.use
+permissions:
+  domtownnavigation.use:
+    default: true
+  domtownnavigation.admin:
+    default: op
